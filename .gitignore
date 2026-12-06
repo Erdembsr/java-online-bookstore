@@ -1,0 +1,10 @@
+out/
+*.class
+*.log
+*.lck
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+bin/
